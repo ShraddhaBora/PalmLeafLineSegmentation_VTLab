@@ -1,0 +1,23 @@
+# generated outputs
+output/
+REPORT.md
+REPORT.html
+DECISIONS.md
+export_pdf.py
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# env
+.env
+venv/
+env/
