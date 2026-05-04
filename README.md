@@ -54,13 +54,13 @@ Raw image
 
 ## Dependencies
 
-| Library | Used for |
-|---|---|
-| OpenCV | I/O, CLAHE, NLM, Hough, morphology, remap |
-| scikit-image | Sauvola thresholding |
-| SciPy | Gaussian filter, spline fitting, DP sliding minimum |
-| scikit-learn | DBSCAN clustering |
-| NumPy | Array operations |
+ Library -Used for 
+
+ OpenCV - I/O, CLAHE, NLM, Hough, morphology, remap 
+ scikitimage- Sauvola thresholding 
+ SciPy - Gaussian filter, spline fitting, DP sliding minimum 
+ scikitlearn - DBSCAN clustering 
+ NumPy - Array operations 
 
 ---
 
