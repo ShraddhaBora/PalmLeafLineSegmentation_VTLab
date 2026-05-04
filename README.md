@@ -1,9 +1,5 @@
 # Palm Leaf Line Segmentation
 
-A classical computer vision solution for segmenting text lines in palm leaf manuscript images — no deep learning, no GPU, no labelled training data required.
-
-Built as part of the VTLab Research Assignment 2026 (Problem Statement 2).
-
 ---
 
 ## What it does
